@@ -113,8 +113,12 @@ uninstall:
 
 reinstall: uninstall install
 
+# Pack the package tarball into stage/publish/ and publish that exact tarball
 publish:
-	npm publish
+	rm -rf stage/publish/
+	mkdir -p stage/publish/
+	npm pack --pack-destination stage/publish/
+	npm publish stage/publish/*.tgz
 
 ################################################################
 # Documentation targets
