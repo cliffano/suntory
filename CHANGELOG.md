@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+### Changed
+- Install dependencies via npm ci in deps target, requiring a committed package-lock.json
+- Run Bob from the package's local devDependencies via npm exec instead of a global installation
+- Require Bob 5.4.0 or later as a devDependency in package.json
+- Remove .bob/ in clean target and node_modules/ in rmdeps target directly, so they work before dependencies are installed
+
+### Fixed
+- Fix PATH to include node_modules/.bin instead of node_modules/bin
 
 ## 1.13.0 - 2026-12-05
 ### Changed

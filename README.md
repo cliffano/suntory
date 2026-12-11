@@ -19,7 +19,9 @@ Have a look at [SuntoryExample/](examples/) as an example project which uses Sun
 1. Download `src/Makefile-suntory` as the `Makefile` of your project:
     `curl https://raw.githubusercontent.com/cliffano/suntory/main/src/Makefile-suntory -o Makefile`
 2. Create configuration file `suntory.yml` with properties described in [Configuration](#configuration) section
-3. Run the available `Makefile` targets described in [Usage](#usage) section
+3. Add [Bob](https://github.com/cliffano/bob) as a devDependency, which also creates `package-lock.json` to be committed:
+    `npm install --save-dev --save-exact bob@5.4.0`
+4. Run the available `Makefile` targets described in [Usage](#usage) section
 
 ## Configuration
 
@@ -47,10 +49,10 @@ The following targets are available:
 |--------|-------------|
 | ci | CI target to be executed by CI/CD tool, end to end build of the node.js package |
 | stage | Ensure stage directory exists |
-| clean | Remove all temporary (staged, generated, cached) files using [Bob](https://github.com/cliffano/bob) |
-| deps | Retrieve package dependencies using [npm](https://www.npmjs.com/) and [Bob](https://github.com/cliffano/bob) |
+| clean | Remove all temporary (staged, generated, cached) files |
+| deps | Install package dependencies, including [Bob](https://github.com/cliffano/bob), exactly as locked in package-lock.json using [npm](https://www.npmjs.com/) ci |
 | deps-upgrade | Upgrade package dependencies using [Bob](https://github.com/cliffano/bob) |
-| rmdeps | Remove package dependencies using [Bob](https://github.com/cliffano/bob) |
+| rmdeps | Remove package dependencies |
 | update-to-latest | Update Makefile to the latest version tag |
 | update-to-main | Update Makefile to the main branch |
 | update-to-version | Update Makefile to the version defined in `TARGET_SUNTORY_VERSION` parameter |
