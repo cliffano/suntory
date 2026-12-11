@@ -43,7 +43,7 @@ stage:
 
 # Remove all temporary (staged, generated, cached) files
 clean:
-	npm exec --no -- bob clean
+	rm -rf .bob/
 
 ################################################################
 # Dependencies targets
@@ -62,7 +62,7 @@ deps-upgrade:
 	npm exec --no -- bob updep
 
 rmdeps:
-	npm exec --no -- bob rmdep
+	rm -rf node_modules/
 
 ################################################################
 # Formatting targets

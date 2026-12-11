@@ -49,10 +49,10 @@ The following targets are available:
 |--------|-------------|
 | ci | CI target to be executed by CI/CD tool, end to end build of the node.js package |
 | stage | Ensure stage directory exists |
-| clean | Remove all temporary (staged, generated, cached) files using [Bob](https://github.com/cliffano/bob) |
+| clean | Remove all temporary (staged, generated, cached) files |
 | deps | Install package dependencies, including [Bob](https://github.com/cliffano/bob), exactly as locked in package-lock.json using [npm](https://www.npmjs.com/) ci |
 | deps-upgrade | Upgrade package dependencies using [Bob](https://github.com/cliffano/bob) |
-| rmdeps | Remove package dependencies using [Bob](https://github.com/cliffano/bob) |
+| rmdeps | Remove package dependencies |
 | update-to-latest | Update Makefile to the latest version tag |
 | update-to-main | Update Makefile to the main branch |
 | update-to-version | Update Makefile to the version defined in `TARGET_SUNTORY_VERSION` parameter |
