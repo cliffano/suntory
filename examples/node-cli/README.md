@@ -4,7 +4,7 @@
 
 <!-- BEGIN:BADGES -->
 [![Build Status](https://github.com/pakkunbot/node-cli/workflows/CI/badge.svg)](https://github.com/pakkunbot/node-cli/actions?query=workflow%3ACI)
-[![Dependencies Status](https://img.shields.io/librariesio/release/npm/nodecli)](https://libraries.io/npm/nodecli)
+[![Dependencies Status](https://img.shields.io/badge/dependencies-npmgraph-blue)](https://npmgraph.js.org/?q=nodecli#color=outdated)
 [![Code Scanning Status](https://github.com/pakkunbot/node-cli/workflows/CodeQL/badge.svg)](https://github.com/pakkunbot/node-cli/actions?query=workflow%3ACodeQL)
 [![Coverage Status](https://coveralls.io/repos/github/pakkunbot/node-cli/badge.svg?branch=main)](https://coveralls.io/r/pakkunbot/node-cli?branch=main)
 [![Security Status](https://snyk.io/test/github/pakkunbot/node-cli/badge.svg)](https://snyk.io/test/github/pakkunbot/node-cli)
