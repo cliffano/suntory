@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Fixed
+- Fix ERMARGS error on uninstall target on node 26
+
 ## 1.14.0 - 2026-12-11
 ### Changed
 - Install dependencies via npm ci in deps target, requiring a committed package-lock.json

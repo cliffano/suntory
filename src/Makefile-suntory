@@ -108,7 +108,7 @@ install: package
 	npm link .
 
 uninstall:
-	npm unlink -g
+	npm unlink -g $(PACKAGE_NAME)
 
 reinstall: uninstall install
 
