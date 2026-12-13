@@ -20,7 +20,7 @@ Have a look at [SuntoryExample/](examples/) as an example project which uses Sun
     `curl https://raw.githubusercontent.com/cliffano/suntory/main/src/Makefile-suntory -o Makefile`
 2. Create configuration file `suntory.yml` with properties described in [Configuration](#configuration) section
 3. Add [Bob](https://github.com/cliffano/bob) as a devDependency, which also creates `package-lock.json` to be committed:
-    `npm install --save-dev --save-exact bob@5.4.0`
+    `npm install --save-dev --save-exact bob@5.5.1`
 4. Run the available `Makefile` targets described in [Usage](#usage) section
 
 ## Configuration
