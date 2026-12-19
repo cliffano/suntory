@@ -51,6 +51,7 @@ clean:
 # Install the Node.js package dependencies, including Bob, exactly as locked in package-lock.json
 deps:
 	$(call deps_extra)
+	$(call run_hook,x-pre-deps)
 	npm ci
 
 deps-extra-apt:
