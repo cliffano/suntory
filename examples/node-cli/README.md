@@ -73,7 +73,7 @@ Some example configuration files are available on [examples](examples) folder.
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://pakkunbot.github.io/node-cli/complexity/plato/index.html)
+* [Code complexity report](https://pakkunbot.github.io/node-cli/complexity/eslint.txt)
 * [Unit tests report](https://pakkunbot.github.io/node-cli/test/mocha.txt)
 * [Test coverage report](https://pakkunbot.github.io/node-cli/coverage/c8/index.html)
 * [Integration tests report](https://pakkunbot.github.io/node-cli/test-integration/cmdt.txt)
