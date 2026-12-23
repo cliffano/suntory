@@ -52,6 +52,7 @@ The following targets are available:
 | clean | Remove all temporary (staged, generated, cached) files |
 | deps | Install package dependencies, including [Bob](https://github.com/cliffano/bob), exactly as locked in package-lock.json using [npm](https://www.npmjs.com/) ci |
 | deps-upgrade | Upgrade package dependencies using [Bob](https://github.com/cliffano/bob) |
+| deps-override | Add and remove overrides for vulnerable sub-dependencies using [pkjutil](https://github.com/cliffano/pkjutil) sync-overrides, then update package-lock.json using [npm](https://www.npmjs.com/) install |
 | rmdeps | Remove package dependencies |
 | update-to-latest | Update Makefile to the latest version tag |
 | update-to-main | Update Makefile to the main branch |
