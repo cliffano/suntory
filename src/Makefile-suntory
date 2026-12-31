@@ -62,6 +62,9 @@ deps-extra-apt:
 deps-upgrade:
 	npm exec --no -- bob updep
 
+deps-lock:
+	npm install --package-lock-only
+
 deps-override:
 	npm exec --no -- pkjutil sync-overrides
 	npm install
@@ -245,4 +248,4 @@ release-patch:
 
 ################################################################
 
-.PHONY: $(1) all ci stage clean deps deps-extra-apt deps-upgrade deps-override rmdeps style lint complexity test test-integration test-examples coverage package install uninstall reinstall publish doc update-to-latest update-to-main update-to-version update-dotfiles update-partials release-major release-minor release-patch
+.PHONY: $(1) all ci stage clean deps deps-extra-apt deps-upgrade deps-lock deps-override rmdeps style lint complexity test test-integration test-examples coverage package install uninstall reinstall publish doc update-to-latest update-to-main update-to-version update-dotfiles update-partials release-major release-minor release-patch

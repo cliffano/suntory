@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 ### Added
 - Add deps-override target to sync overrides of vulnerable sub-dependencies using pkjutil
+- Add deps-lock target for updating package-lock.json
 
 ## 1.16.0 - 2026-12-20
 ### Added
